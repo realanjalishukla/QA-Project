@@ -1,2 +1,9 @@
-# ZA Charity Foundation Assignment
-End-to-end QA portfolio featuring manual test plan, 25 test cases, bug reports (GitHub Issues & Kanban), Playwright E2E automation for SauceDemo, and ReqRes API tests with GitHub Actions CI. qa-testing manual-testing playwright api-testing saucedemo reqres github-actions bug-tracking
+# Part 3 — Test Automation (Playwright)
+
+Automated Playwright suite covering **TC-01 through TC-08** against [SauceDemo](https://www.saucedemo.com/).
+
+## Setup & Run
+1. Install dependencies:
+   ```bash
+   npm install
+   
